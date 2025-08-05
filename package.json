@@ -1,0 +1,30 @@
+{
+  "name": "rag-query-retrieval-system",
+  "version": "1.0.0",
+  "description": "LLM-Powered Intelligent Query-Retrieval System for Hackathon",
+  "main": "rag.py",
+  "scripts": {
+    "start": "python rag.py",
+    "dev": "python rag.py",
+    "test": "python test.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DevankU/HackRx1"
+  },
+  "keywords": [
+    "rag",
+    "llm",
+    "document-processing",
+    "pinecone",
+    "fastapi",
+    "langchain",
+    "insurance",
+    "hackathon"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "python": ">=3.11"
+  }
+}
